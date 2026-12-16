@@ -1,0 +1,8 @@
+status,count
+shipped,7
+done,8
+shipped,5
+shipped-late,62
+shipped,9
+done,11
+cat: data/missing.csv: No such file or directory
