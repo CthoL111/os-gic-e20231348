@@ -1,0 +1,30 @@
+        }
+
+        pool.shutdown();
+        pool.awaitTermination(30, TimeUnit.SECONDS);
+
+        System.out.println("\nMain: all tasks completed. Pool shut down.");
+    }
+}
+EOF
+
+ 2295  javac ThreadDemo.java RunnableDemo.java PoolDemo.java
+ 2296  java ThreadDemo > result_thread_demo.txt 2>&1
+ 2297  java RunnableDemo > result_runnable_demo.txt 2>&1
+ 2298  java PoolDemo > result_pool_demo.txt 2>&1
+ 2299  cat result_thread_demo.txt result_runnable_demo.txt result_pool_demo.txt
+ 2300  history | tail -n 30 > command_used_java.txt
+ 2301  rm -f *.class
+ 2302  history | tail -n 30 > command_used_java.txt
+ 2303  rm -f *.class
+ 2304  javac ThreadDemo.java RunnableDemo.java PoolDemo.java
+ 2305  java ThreadDemo > result_thread_demo.txt 2>&1
+ 2306  java RunnableDemo > result_runnable_demo.txt 2>&1
+ 2307  java PoolDemo > result_pool_demo.txt 2>&1
+ 2308  cat result_thread_demo.txt result_runnable_demo.txt result_pool_demo.txt
+ 2309  javac ThreadDemo.java RunnableDemo.java PoolDemo.java
+ 2310  clear
+ 2311  java ThreadDemo; java RunnableDemo; java PoolDemo
+ 2312  rm -f *.class
+ 2313  ls
+ 2314  history | tail -n 30 > command_used_java.txt

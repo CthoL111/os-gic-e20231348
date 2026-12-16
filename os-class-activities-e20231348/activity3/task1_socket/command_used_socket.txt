@@ -1,0 +1,20 @@
+
+ 2242  gcc -o server server.c
+ 2243  gcc -o client client.c
+ 2244  ./client
+ 2245  cd ~/os-gic-e20231348/os-class-activities-e20231348/activity3/task1_socket
+ 2246  ./server
+ 2247  cd ~/os-gic-e20231348/os-class-activities-e20231348/activity3/task1_socket
+ 2248  ss -ltn | grep 9348
+ 2249  sed -i 's/#define PORT 8080/#define PORT 9348/' server.c client.c
+ 2250  gcc -o server server.c
+ 2251  gcc -o client client.c
+ 2252  ./client
+ 2253  ./server
+ 2254  ./server > result_server.txt 2>&1 &
+ 2255  sleep 1
+ 2256  ./client > result_client.txt 2>&1
+ 2257  wait
+ 2258  cat result_server.txt result_client.txt > result_socket.txt
+ 2259  cat result_socket.txt
+ 2260  history | tail -n 20 > command_used_socket.txt
